@@ -1,10 +1,10 @@
 **Step 1: Installing GitHub Desktop**
 Install [GitHub Desktop](https://desktop.github.com/) with the installer.
 Just skip the registration.
-Images
+
 **Step 2: Cloning the Repository**
 Click on Clone Repository (Ctrl+Shift+O, if you're already in the main menu and don't see this window like on the screenshot below).
-Images
+
 Click URL and copy/paste in the following:
 https://github.com/SVNihilism/Sayaadi-Shenanigans
 
@@ -16,17 +16,15 @@ C:\Users\<User>\Documents\Paradox Interactive\Crusader Kings III\mod\WCSS
 
 ❗ **ATTENTION!** There must be your username instead of <User>. Plus, don't forget that "Users" and "Documents" folders may be translated into the language of your OS.
 
-Images
 Click Clone and wait till the cloning is finished.
 **Step 3: Enabling the Mod**
 Copy and paste (do not cut and paste!) WCSS.mod, located in the just downloaded Crusader Kings III\mod\WCSS folder, into the Crusader Kings III\mod folder.
 **❗ ATTENTION!** At this point you have to have a WCSS folder and a WCSS.mod file in C:\Users\<User>\Documents\Paradox Interactive\Crusader Kings III\mod. Check them to confirm you can do the next step.
 
-Images
 Open the launcher, click Manage Mods or Add Mods, check Sayaadi Shenangians.
 
 **You CANNOT have both this version and the steam version active at the same time. Unsubscribe from the Steam version!**
-Images
+
 Done!
 
 **Troubleshooting**
@@ -48,7 +46,6 @@ A2 - There are problems with the path inside the .mod file or you have other ver
 
 Create a new mod in the launcher (all installed mods -> upload mod -> create a mod)
 
-Images
 Open newly created .mod file with any text file editor, like notepad
 
 Also, open Crusader Kings III/mod/WCSS.mod with any text file editor
@@ -57,7 +54,6 @@ Copy path line from the newly created mod and use it as a replacement to the pat
 
 Change the mod folder name in the pasted path (the word at the end of the path, before this " bracket) from whatever you named the new mod to WCSS
 
-Images
 2.2 - If you have any not standard English characters in the username, such as Cyrillic script, Chinese characters or even letters like á, č, è, and so on, then create a GitHub folder in your C: drive and move the mod folder to it, so the end path for the mod folder would be C:/GitHub/WCSS. Manually change the path line in Crusader Kings III\mod\WCSS.mod by opening the file with a notepad to C:/GitHub/WCSS"
 
 2.3 - If you have another version of the mod i.e., you have the mod from Steam Workshop installed, remove it as it will conflict with the github version.
