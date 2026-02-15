@@ -17,6 +17,7 @@ C:\Users\<User>\Documents\Paradox Interactive\Crusader Kings III\mod\SS
 ❗ **ATTENTION!** There must be your username instead of <User>. Plus, don't forget that "Users" and "Documents" folders may be translated into the language of your OS.
 
 Click Clone and wait till the cloning is finished.
+
 **Step 3: Enabling the Mod**
 Copy and paste (do not cut and paste!) SS.mod, located in the just downloaded Crusader Kings III\mod\SS folder, into the Crusader Kings III\mod folder.
 **❗ ATTENTION!** At this point you have to have a SS folder and a SS.mod file in C:\Users\<User>\Documents\Paradox Interactive\Crusader Kings III\mod. Check them to confirm you can do the next step.
