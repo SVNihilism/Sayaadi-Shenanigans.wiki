@@ -12,14 +12,14 @@ When choosing a location for the repository, choose…
 C:\Users\<User>\Documents\Paradox Interactive\Crusader Kings III\mod
 
 Check your Local path, it must show…
-C:\Users\<User>\Documents\Paradox Interactive\Crusader Kings III\mod\WCSS
+C:\Users\<User>\Documents\Paradox Interactive\Crusader Kings III\mod\SS
 
 ❗ **ATTENTION!** There must be your username instead of <User>. Plus, don't forget that "Users" and "Documents" folders may be translated into the language of your OS.
 
 Click Clone and wait till the cloning is finished.
 **Step 3: Enabling the Mod**
-Copy and paste (do not cut and paste!) WCSS.mod, located in the just downloaded Crusader Kings III\mod\WCSS folder, into the Crusader Kings III\mod folder.
-**❗ ATTENTION!** At this point you have to have a WCSS folder and a WCSS.mod file in C:\Users\<User>\Documents\Paradox Interactive\Crusader Kings III\mod. Check them to confirm you can do the next step.
+Copy and paste (do not cut and paste!) SS.mod, located in the just downloaded Crusader Kings III\mod\SS folder, into the Crusader Kings III\mod folder.
+**❗ ATTENTION!** At this point you have to have a SS folder and a SS.mod file in C:\Users\<User>\Documents\Paradox Interactive\Crusader Kings III\mod. Check them to confirm you can do the next step.
 
 Open the launcher, click Manage Mods or Add Mods, check Sayaadi Shenangians.
 
@@ -32,15 +32,15 @@ Q1 - I don't see the mod in the launcher.
 
 A1 - The launcher can't locate the .mod file.
 
-1.1 - Check that you COPIED&PASTED .mod and have two WCSS.mod files. One in C:\Users\<User>\Documents\Paradox Interactive\Crusader Kings III\mod\WCSS. And the second one is in C:\Users\<User>\Documents\Paradox Interactive\Crusader Kings III\mod.
+1.1 - Check that you COPIED&PASTED .mod and have two SS.mod files. One in C:\Users\<User>\Documents\Paradox Interactive\Crusader Kings III\mod\SS. And the second one is in C:\Users\<User>\Documents\Paradox Interactive\Crusader Kings III\mod.
 
-1.2 - If you have your documents on another hard drive. For example, if you have your documents in D:/Documents, then the launcher will search for mods on that drive - your path to the mod should be not C:\Users\<User>\Documents\Paradox Interactive\Crusader Kings III\mod\WCSS, but D:\Documents\Paradox Interactive\Crusader Kings III\mod\WCSS. Change path in the .mod file as described in A2, except the path should be D:/Documents/Paradox Interactive/Crusader Kings III/mod/WCSS instead of C:/Users/<User>/Documents/Paradox Interactive/Crusader Kings III/mod/WCSS
+1.2 - If you have your documents on another hard drive. For example, if you have your documents in D:/Documents, then the launcher will search for mods on that drive - your path to the mod should be not C:\Users\<User>\Documents\Paradox Interactive\Crusader Kings III\mod\SS, but D:\Documents\Paradox Interactive\Crusader Kings III\mod\SS. Change path in the .mod file as described in A2, except the path should be D:/Documents/Paradox Interactive/Crusader Kings III/mod/SS instead of C:/Users/<User>/Documents/Paradox Interactive/Crusader Kings III/mod/SS
 
 Q2 - The vanilla game launches when I select the mod/I can't select the mod in the launcher.
 
 A2 - There are problems with the path inside the .mod file or you have other version of the mod installed.
 
-2.1 - Manually change the path line in Crusader Kings III\mod\WCSS.mod by opening the file with a notepad to path="C:/Users/<User>/Documents/Paradox Interactive/Crusader Kings III/mod/WCSS"
+2.1 - Manually change the path line in Crusader Kings III\mod\SS.mod by opening the file with a notepad to path="C:/Users/<User>/Documents/Paradox Interactive/Crusader Kings III/mod/SS"
 
 2.1.5 - If it didn't helped
 
@@ -48,13 +48,13 @@ Create a new mod in the launcher (all installed mods -> upload mod -> create a m
 
 Open newly created .mod file with any text file editor, like notepad
 
-Also, open Crusader Kings III/mod/WCSS.mod with any text file editor
+Also, open Crusader Kings III/mod/SS.mod with any text file editor
 
-Copy path line from the newly created mod and use it as a replacement to the path line in the /mod/WCSS.mod file
+Copy path line from the newly created mod and use it as a replacement to the path line in the /mod/SS.mod file
 
-Change the mod folder name in the pasted path (the word at the end of the path, before this " bracket) from whatever you named the new mod to WCSS
+Change the mod folder name in the pasted path (the word at the end of the path, before this " bracket) from whatever you named the new mod to SS
 
-2.2 - If you have any not standard English characters in the username, such as Cyrillic script, Chinese characters or even letters like á, č, è, and so on, then create a GitHub folder in your C: drive and move the mod folder to it, so the end path for the mod folder would be C:/GitHub/WCSS. Manually change the path line in Crusader Kings III\mod\WCSS.mod by opening the file with a notepad to C:/GitHub/WCSS"
+2.2 - If you have any not standard English characters in the username, such as Cyrillic script, Chinese characters or even letters like á, č, è, and so on, then create a GitHub folder in your C: drive and move the mod folder to it, so the end path for the mod folder would be C:/GitHub/SS. Manually change the path line in Crusader Kings III\mod\SS.mod by opening the file with a notepad to C:/GitHub/SS"
 
 2.3 - If you have another version of the mod i.e., you have the mod from Steam Workshop installed, remove it as it will conflict with the github version.
 
